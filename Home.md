@@ -1,7 +1,5 @@
 Welcome to the ameliabot wiki!
 
-Welcome to the ameliabot wiki!
-
 The command below should be issued after the installation.
 
 ~~~
